@@ -25,6 +25,7 @@ public class update {
 
             int rowsAffected = stmt.executeUpdate(updateSQL);
             System.out.println("rows Added");
+            System.out.println("reddy gari abbai");
         }
         catch(SQLException e) {
 
